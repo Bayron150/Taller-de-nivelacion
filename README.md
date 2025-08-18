@@ -8,7 +8,7 @@ Le presentamos por parte de Bayron Daniel Saldaña y Janner Mauricio Quintero el
 - Invertir una Cadena
 
 ## GIT
-* 1 ¿Qué es un repositorio en Git y cómo se diferencia de un proyecto "normal"? *
+** 1 ¿Qué es un repositorio en Git y cómo se diferencia de un proyecto "normal"? **
 
 R- Es un directorio que contiene varios archivos de un proyectoguarda objetos, commits, ramas y configuraciones como un contenedor.
 a diferencia de uno normal, no solo es una carpeta de archivos, un repositorio git almacena todo el historial del proyecto, permitiendo revertir a versiones anteriores.
