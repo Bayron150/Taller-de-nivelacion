@@ -46,13 +46,15 @@ R- Es un puntero movil y ligero a un commit. Se gestiona de la siguiente manera:
 master / main que son punteros a los commit mas recientes de las ramas principales. Cuando haces un nuevo commit, Git crea un objeto commit y mueve automaticamnete el puntero de la rama actual y el puntero HEAD
 
 7 ¿Cómo se realiza un merge y qué conflictos pueden surgir? ¿Cómo se resuelven?
-R-
+R- Se realiza con el comando git merge "Nombre-rama". Git combina las historia de 2 ramas diferentes en una nueva.
+Los conflictos del merge, surgen cuando 2 ramas tenen cambios en la misma linea de codigo o un archivo ha sio borrado en una rama y modificado en otra.
+La solucion, debe editarse manualmente el archivo con el conflicto. Git marca las secciones en conflicto con <<<<<<<,======= y >>>>>>>. Debes borrar estas marcas, elegir el codigo final que quieres mantener, guardar el archivo y luego usar git add <archivo> y git commit para finalizar el merge.
 
 8 ¿Cómo funciona el área de staging (git add) y qué pasa si omito este paso?
-R-
+R- toma cambios de los archivos en el directorio de trabajo y los coloca en el area de staging. Permite seleccionar que cambios especificos quieres incluir en el proximo commit. Omitiendo el git add, el git commit no incluira los cambios que has hecho en tus archivos.
 
 9 ¿Qué es el archivo .gitignore y cómo influye en el seguimiento de archivos?
-R-
+R- Es un archivo de texto en el que enumeras los archivos dierctos que Git debe ignorar. Influye en el seguimiento de archivos poruqe Git no rasteara, pedira que agreges, ni incluira en un commit a ninguno de los archivos que coicidan con los patrones listados en este archivo.
 
 10 ¿Cuál es la diferencia entre un “commit amend” (--amend) y un nuevo commit?
 R-
